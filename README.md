@@ -1,10 +1,15 @@
 # Curio ✳
 
+**Go down better rabbit holes.**  
+*An antidote to algorithmic feeds.*
+
 ![Curio vineyard illustration](docs/curio-preview.svg)
 
-If I ask for Chardonnay, why might the label say Chablis?
+I built Curio for the five minutes when I’d usually reach for social media. I wanted to pick the question I’d spend them on.
 
-Curio is my field notebook for the things I get curious about outside work. I take one question, find where it belongs in a book, and turn it into something I can play through in a few minutes. The interface and lessons are in Chinese, with the terms you’ll see on labels left in their original languages.
+Say I ask for Chardonnay and the shopkeeper hands me a bottle marked *Chablis*. Did I get what I asked for? In Curio, I can guess, take the label apart, then try to spot the right bottle on a different shelf. That’s a whole lesson. I can stop there or follow the question into the geography of Burgundy.
+
+The interface and lessons are in Chinese, with the terms you’ll see on labels left in their original languages.
 
 ## Four rabbit holes
 
@@ -31,4 +36,8 @@ Visit http://localhost:8000 and choose Reading room. No build step, accounts, an
 - How much changes if I grind the same coffee one step finer?
 - Can I tell how long a rum spent in wood just by looking at it?
 
-I’m adding one small experiment at a time.
+## How the collection grows
+
+I add one question at a time to an existing chapter. Each lesson starts with something you might notice in everyday life, gives you a chance to guess or try something, then explains what happened and points to a source. A good stopping point is when you can use the idea somewhere else.
+
+The book maps give each new question a home. The next visit can start wherever your curiosity takes you.
